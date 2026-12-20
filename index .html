@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astral – Gizlilik Politikası</title>
+<meta name="description" content="Astral yapay zeka uygulamasının gizlilik politikası: hangi veriler cihazında kalır, hangi hizmetlere gönderilir.">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--mut:#5b6677;--card:#f4f7fb;--ac:#1f6feb;--bd:#dde3ec}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--mut:#9aa7b8;--card:#161b22;--ac:#58a6ff;--bd:#30363d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:1.9rem;margin:0 0 4px}
+h2{font-size:1.15rem;margin:30px 0 8px;padding-top:6px;border-top:1px solid var(--bd)}
+p,li{margin:.5em 0}
+ul{padding-left:1.2em}
+.mut{color:var(--mut);font-size:.92rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 16px;margin:14px 0}
+a{color:var(--ac)}
+footer{margin-top:40px;color:var(--mut);font-size:.88rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Astral – Gizlilik Politikası</h1>
+<p class="mut">Son güncelleme: 20 Aralık 2026 · Geliştirici: BoraCoreStudios</p>
+
+<div class="card"><strong>Kısaca:</strong> Astral’ın hesap sistemi ve kendi sunucusu yoktur. Sohbetlerin ve ayarların cihazında durur. Yapay zeka yanıtı üretmek için gerekli veriler, senin girdiğin kendi API anahtarınla doğrudan ilgili hizmetlere (Google Gemini ve isteğe bağlı olarak Groq, Open-Meteo, BigDataCloud) gönderilir. BoraCoreStudios bu verileri toplamaz, saklamaz ve satmaz.</div>
+
+<h2>1. Geliştirici ve iletişim</h2>
+<p>Astral uygulaması BoraCoreStudios tarafından geliştirilmiştir. Gizlilikle ilgili sorular, talepler ve şikâyetler için: <a href="mailto:borabugra77@gmail.com">borabugra77@gmail.com</a></p>
+
+<h2>2. Cihazında saklanan veriler</h2>
+<p>Aşağıdaki veriler yalnızca cihazının yerel depolamasında tutulur ve BoraCoreStudios’a gönderilmez:</p>
+<ul>
+<li>Sohbet geçmişin ve eklediğin dosyalarla ilgili sohbet kayıtları</li>
+<li>Ayarların, hafıza notların, hikâye ilerlemen, günlük görev sayaçların ve oluşturduğun özel karakter</li>
+<li>API anahtarların (Gemini ve isteğe bağlı Groq anahtarı)</li>
+<li>İsteğe bağlı PIN kilidin (cihazda özet olarak tutulur, yalnızca uygulama ekranını kilitler)</li>
+</ul>
+<p>Ayarlar bölümünden “Tüm verilerimi sil” ile bunları istediğin zaman silebilir, “Yedek al” ile dosyaya alabilirsin. Yedek dosyası sohbetlerini ve ayarlarını içerir; API anahtarını içermez. Uygulamayı kaldırırsan cihazdaki veriler de silinir.</p>
+
+<h2>3. Google Gemini’ye gönderilen veriler</h2>
+<p>Yapay zeka yanıtlarını üretmek için şu veriler, senin API anahtarınla doğrudan Google’a gönderilir:</p>
+<ul>
+<li>Yazdığın mesajlar ve sohbet bağlamı, hafıza notların</li>
+<li>Eklediğin veya kamerayla çektiğin fotoğraflar, belgeler ve dosyalar (büyük dosyalar Google’ın dosya hizmetine yüklenir ve belirli bir süre sonra otomatik silinir)</li>
+<li>Gemini Live ile sesli konuşurken mikrofon sesin ve kamera açıksa kamera görüntüleri, gerçek zamanlı olarak</li>
+<li>Sesli okuma için yanıt metinleri</li>
+<li>İnternet araması açıkken Gemini’nin kendi Google araması için sorgun</li>
+</ul>
+<p>Bu verilerin işlenmesi Google’ın Gemini API Şartları ve Gizlilik Politikası’na tabidir. Ücretsiz kullanım katmanında Google, gönderilen içerikleri ürünlerini geliştirmek için kullanabilir. Bu nedenle hassas kişisel bilgilerini (kimlik, sağlık, banka bilgileri vb.) paylaşmamanı öneririz.</p>
+
+<h2>4. Konum ve hava durumu</h2>
+<p>Konum izni isteğe bağlıdır. Yalnızca hava durumunu sorduğunda ve izin verdiğinde cihazının yaklaşık konumu (yaklaşık 1 km hassasiyetle) kullanılır. Bu konum, hava verisini almak için Open-Meteo (open-meteo.com) servisine, şehir adını bulmak için BigDataCloud (bigdatacloud.com) servisine gönderilir. Konum kalıcı olarak kaydedilmez; en fazla 10 dakika cihazının belleğinde tutulur. Hava durumu özeti ve şehir adı, sorunu yanıtlamak için Google Gemini’ye iletilir. İznini cihaz ayarlarından istediğin zaman kapatabilirsin; kapatırsan yalnızca hava durumu özelliği çalışmaz.</p>
+
+<h2>5. İnternet araması (isteğe bağlı)</h2>
+<p>Groq anahtarı girip internet aramasını açarsan, arama sorguların Groq’a (api.groq.com) gönderilir ve Groq’un şartları ile gizlilik politikası geçerli olur.</p>
+
+<h2>6. Sorun bildirme formu</h2>
+<p>“Sorun bildir” veya yanıtların altındaki “Bildir” düğmesi seni bir Google Formu’na yönlendirir. Forma yazdığın bilgiler (sorun türü, açıklama, varsa yapıştırdığın yapay zeka yanıtı, cihaz bilgisi ve isteğe bağlı e-posta adresin) Google Formlar üzerinden geliştiriciye ulaşır ve yalnızca sorunu çözmek ve gerekirse sana yanıt vermek için kullanılır. Forma göndermek tamamen isteğe bağlıdır; hassas bilgi yazmamanı öneririz.</p>
+
+<h2>7. İzinler</h2>
+<ul>
+<li><strong>Mikrofon:</strong> sesli komut ve sesli konuşma için</li>
+<li><strong>Kamera:</strong> fotoğraf çekip göndermek ve Gemini Live’da canlı kamera için</li>
+<li><strong>Konum:</strong> yalnızca hava durumu için (isteğe bağlı)</li>
+<li><strong>Dosya erişimi:</strong> yalnızca senin seçtiğin dosyaları eklemek ve oluşturulan belgeleri kaydetmek için</li>
+</ul>
+<p>Sesli komut, cihazının konuşma tanıma servisi (Android’de Google) tarafından işlenebilir. Tüm izinleri cihaz ayarlarından istediğin zaman geri alabilirsin.</p>
+
+<h2>8. Reklam ve takip</h2>
+<p>Astral reklam göstermez ve kullanım analizi veya takip aracı içermez.</p>
+
+<h2>9. Çocuklar</h2>
+<p>Astral 18 yaş altı çocuklara yönelik değildir.</p>
+
+<h2>10. Yapay zeka yanıtları</h2>
+<p>Yapay zeka yanıtları hatalı veya güncel olmayabilir. Tıbbi, hukuki ve finansal gibi önemli konularda bilgileri başka kaynaklardan doğrula. Uygulamadaki şablonlar hukuki tavsiye değildir. Zararlı veya uygunsuz bir yanıtla karşılaşırsan uygulamadaki “Bildir” düğmesiyle bize bildirebilirsin. API kullanım ücretleri ve limitleri senin kendi hesabına aittir.</p>
+
+<h2>11. Verilerin saklanması ve silinmesi</h2>
+<p>BoraCoreStudios senin verilerini sunucularında tutmadığı için bizde silinecek bir kayıt yoktur; cihazındaki verileri Ayarlar’dan silebilirsin. Google, Groq, Open-Meteo ve BigDataCloud tarafında işlenen veriler, bu şirketlerin kendi politikalarına tabidir ve silme talepleri için onlara başvurman gerekir.</p>
+
+<h2>12. Haklarınız</h2>
+<p>6698 sayılı KVKK ve GDPR kapsamındaki bilgi alma, erişim, düzeltme ve silme haklarına ilişkin taleplerini yukarıdaki e-posta adresine iletebilirsin. Verilerin cihazında durduğu için çoğu işlemi uygulamadan kendin yapabilirsin.</p>
+
+<h2>13. Değişiklikler</h2>
+<p>Bu politika güncellenebilir. Güncel sürüm bu sayfada yayımlanır ve yukarıdaki tarih değişir.</p>
+
+<h2>English summary</h2>
+<p>Astral has no accounts and no developer-run servers. Chats, settings and API keys stay on your device. To produce replies, your messages, files, photos, voice and camera frames (during Gemini Live) are sent directly to Google Gemini using your own API key. If you allow location, an approximate location (about 1 km) is sent to Open-Meteo and BigDataCloud for weather and is not stored. If you enable web search with a Groq key, search queries go to Groq. The in-app report form uses Google Forms. Astral shows no ads and contains no analytics. It is not intended for children under 18. Contact: <a href="mailto:borabugra77@gmail.com">borabugra77@gmail.com</a></p>
+
+<footer>© 2026 BoraCoreStudios</footer>
+</main>
+</body>
+</html>
